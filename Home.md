@@ -3,7 +3,7 @@
 Note: This guide is currently a work in progress.
 
 * Installing Gummi
- * Install Gummi for your platform
+ * Install for your platform
  * Compiling from source
 
 * Using Gummi
