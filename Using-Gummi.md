@@ -85,8 +85,6 @@ The project overview tab uses two different icons to signify some status for the
 
 (An "error" icon means that the file is in the project, but Gummi couldn’t load it. Most likely because it is either deleted, moved or damaged.)
 
-## Gummi/LaTeX for academic purposes
-
 ## Keyboard Shortcuts
 
 #### File operations
