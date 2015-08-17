@@ -11,10 +11,10 @@ Note: This guide is currently a work in progress.
  * [Gummi/LaTeX for academic purposes](https://github.com/alexandervdm/gummi/wiki/Using-Gummi#gummilatex-for-academic-purposes)
  * [Keyboard Shortcuts](https://github.com/alexandervdm/gummi/wiki/Using-Gummi#keyboard-shortcuts)
 
-* [Troubleshooting](https://github.com/alexandervdm/gummi/wiki/Troubleshooting)
-
 * [Getting Involved](https://github.com/alexandervdm/gummi/wiki/Getting-Involved)
  * [Translating Gummi](https://github.com/alexandervdm/gummi/wiki/Getting-Involved#translating-gummi)
+
+* [Troubleshooting](https://github.com/alexandervdm/gummi/wiki/Troubleshooting)
 
 * [Frequently Asked Questions](https://github.com/alexandervdm/gummi/wiki/Frequently-Asked-Questions)
 
