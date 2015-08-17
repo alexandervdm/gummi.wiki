@@ -13,5 +13,8 @@ Note: This guide is currently a work in progress.
 
 * [Troubleshooting](https://github.com/alexandervdm/gummi/wiki/Troubleshooting)
 
+* Getting Involved
+ * Translating Gummi
+
 * [Frequently Asked Questions]
 
