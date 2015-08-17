@@ -1,4 +1,4 @@
-Gummi is available in several ways. If you are an end-user, you will likely be interested in the installation instructions under the '[for your platform](https://github.com/alexandervdm/gummi/wiki/Installing-Gummi#install-for-your-platform)' section. If you are a developer, or you want to run the latest development code - you can also compile Gummi from source. 
+Gummi is available in several ways. If you are an end-user, you will likely be interested in the installation instructions under the [first section](https://github.com/alexandervdm/gummi/wiki/Installing-Gummi#install-for-your-platform)'. If you are a developer, or you want to run the latest development code - you can also compile Gummi from source. 
 
 ## Install for your platform
 
@@ -17,6 +17,8 @@ Gummi was packaged for the following platforms:
 [[images/distro-arch.png]] **Arch:** [Community repository](https://www.archlinux.org/packages/community/i686/gummi/)
 
 [[images/distro-slackware.png]] **Slackware:** [SlackBuilds repository](http://slackbuilds.org/repository/14.1/office/gummi/?search=gummi)
+
+[[images/ms-windows.png]] **Windows:** [See here](https://github.com/alexandervdm/gummi/wiki/Gummi-for-Windows)
 
 Big thanks to all packagers!
 
