@@ -13,8 +13,8 @@ Note: This guide is currently a work in progress.
 
 * [Troubleshooting](https://github.com/alexandervdm/gummi/wiki/Troubleshooting)
 
-* Getting Involved
- * Translating Gummi
+* [Getting Involved](https://github.com/alexandervdm/gummi/wiki/Getting-Involved)
+ * [Translating Gummi](https://github.com/alexandervdm/gummi/wiki/Getting-Involved#translating-gummi)
 
-* [Frequently Asked Questions]
+* [Frequently Asked Questions](https://github.com/alexandervdm/gummi/wiki/Frequently-Asked-Questions)
 
