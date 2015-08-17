@@ -2,10 +2,45 @@ Gummi is available in several ways. If you are an end-user, you will likely be i
 
 ## Install for your platform
 
-Gummi was packages for the following platforms:
+Gummi was packaged for the following platforms:
 
+[[images/distro-ubuntu.png]] **Ubuntu:** [Personal Package Archive](https://launchpad.net/~gummi/+archive/ubuntu/gummi)
 
+[[images/distro-debian.png]] **Debian:** [Official repository](https://packages.qa.debian.org/g/gummi.html)
 
+[[images/distro-fedora.png]] **Fedora:** [Official repository](https://apps.fedoraproject.org/packages/gummi/overview/)
 
+[[images/distro-opensuse.png]] **OpenSUSE:** [Official repository](http://software.opensuse.org/package/gummi)
+
+[[images/distro-gentoo.png]] **Gentoo:** [Portage entry](https://packages.gentoo.org/package/app-editors/gummi)
+
+[[images/distro-arch.png]] **Arch:** [Community repository](https://www.archlinux.org/packages/community/i686/gummi/)
+
+[[images/distro-slackware.png]] **Slackware:** [SlackBuilds repository](http://slackbuilds.org/repository/14.1/office/gummi/?search=gummi)
+
+Big thanks to all packagers!
 
 ## Compile from source 
+
+Compiling Gummi is a multi-step process that allows you to run the latest (untested) development code. This procedure is aimed at advanced users and developers. The instructions below are aimed at Ubuntu/Debian environments but should translate to your platform without issues:
+
+1) Install development tools:
+> apt-get install git intltool libglib2.0-dev libgtk2.0-dev libgtksourceview2.0-dev libpoppler-glib-dev libgtkspell-dev
+
+2) Retrieve Gummi sourcecode
+> git clone https://github.com/alexandervdm/gummi.git
+
+3) Configure Gummi build environment
+
+> cd gummi
+> ./autogen.sh --prefix=/usr
+
+> ./configure --prefix=/usr
+
+4) Compile Gummi
+
+> make
+
+5) Launch the resulting binary 
+
+> cd src && ./gummi
