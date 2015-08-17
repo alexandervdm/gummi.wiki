@@ -1,0 +1,1 @@
+Gummi user guide - written by Guy Edwards
