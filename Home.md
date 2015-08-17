@@ -6,12 +6,12 @@ Note: This guide is currently a work in progress.
  * [Install for your platform](https://github.com/alexandervdm/gummi/wiki/Installing-Gummi#install-for-your-platform)
  * [Compiling from source](https://github.com/alexandervdm/gummi/wiki/Installing-Gummi#compile-from-source)
 
-* Using Gummi
- * Using Gummi features
- * Gummi & LaTeX for academic purposes
- * Keyboard shortcuts reference
+* [Using Gummi](https://github.com/alexandervdm/gummi/wiki/Using-Gummi)
+ * [Using Gummi features](https://github.com/alexandervdm/gummi/wiki/Using-Gummi#using-gummi-features)
+ * [Gummi/LaTeX for academic purposes](https://github.com/alexandervdm/gummi/wiki/Using-Gummi#gummilatex-for-academic-purposes)
+ * [Keyboard Shortcuts](https://github.com/alexandervdm/gummi/wiki/Using-Gummi#keyboard-shortcuts)
 
-* Troubleshooting
+* [Troubleshooting](https://github.com/alexandervdm/gummi/wiki/Troubleshooting)
 
-* FAQ
+* [Frequently Asked Questions]
 
