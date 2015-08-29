@@ -35,6 +35,7 @@ Compiling Gummi is a multi-step process that allows you to run the latest (untes
 3) Configure Gummi build environment
 
 > cd gummi
+
 > ./autogen.sh --prefix=/usr
 
 > ./configure --prefix=/usr
