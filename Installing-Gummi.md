@@ -48,7 +48,7 @@ Compiling Gummi is a multi-step process that allows you to run the latest (untes
 
 > make install
 
-Note: I do not recommended installing software outside of your package manager. You can also compile the Gummi sourcecode and use the resulting binary without installing by using the development Makefile. Use the following steps for this alternative procedure:
+Note: I do not recommend installing software outside of your package manager. You can also compile the Gummi sourcecode and use the resulting binary without installing by using the development Makefile. Run the following command to use this alternative procedure:
 
 > cd src && make && ./gummi 
 
