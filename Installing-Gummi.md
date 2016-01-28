@@ -16,6 +16,8 @@ Gummi was packaged for the following platforms:
 
 [[images/distro-arch.png]] **Arch:** [Community repository](https://www.archlinux.org/packages/community/i686/gummi/)
 
+![](http://shadowice.org/~flocke/images/linux/distro-exherbo.png) **Exherbo Linux:** [Third party repository (flocke)](https://git.exherbo.org/summer/packages/app-editors/gummi/index.html)
+
 [[images/distro-slackware.png]] **Slackware:** [SlackBuilds repository](http://slackbuilds.org/repository/14.1/office/gummi/?search=gummi)
 
 [[images/ms-windows.png]] **Windows:** [See here](https://github.com/alexandervdm/gummi/wiki/Gummi-for-Windows)
