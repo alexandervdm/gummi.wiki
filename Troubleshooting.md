@@ -9,7 +9,7 @@ Try to remove the files snippets.cfg and gummi.cfg that are located at /home/[_{
 
 #### Spell-checking is missing or not working.
 
-Firstly check that spell checking is enabled in Edit → Preferences → Miscellaneous → (select a language)
+Firstly check that a language for spell checking is selected in Edit → Preferences → Miscellaneous → (select a language) and verify that the setting "Enable spell-checking" is enabled in the Document menu. 
 
 Gummi uses the gtkspell library as its back-end for spell checking. This functionality is considered optional, and as a result some packagers may not make the Gummi package directly dependent on it. Therefore check if gtkspell is installed on your system (`apt-get install gtkspell` or `yum install gtkspell`). A dictionary package for the language of your choice (usually called `myspell-_{your-country-code}`_) must also be installed so that gtkspell has a dictionary to check against.
 
