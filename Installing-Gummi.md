@@ -4,7 +4,7 @@ Gummi is available in several ways. If you are an end-user, you will likely be i
 
 Gummi was packaged for the following platforms:
 
-[[images/distro-ubuntu.png]] **Ubuntu:** [Personal Package Archive](https://launchpad.net/~gummi/+archive/ubuntu/gummi)
+[[images/distro-ubuntu.png]] **Ubuntu:** [Official repository](https://packages.ubuntu.com/search?keywords=gummi)
 
 [[images/distro-debian.png]] **Debian:** [Official repository](https://packages.qa.debian.org/g/gummi.html)
 
