@@ -31,7 +31,10 @@ Big thanks to all packagers!
 Compiling Gummi is a multi-step process that allows you to run the latest (untested) development code. This procedure is aimed at advanced users and developers. The instructions below are aimed at Ubuntu/Debian environments but should translate to your platform without issues:
 
 1) Install development tools:
-> apt-get install git intltool libglib2.0-dev libgtk2.0-dev libgtksourceview2.0-dev libpoppler-glib-dev libgtkspell-dev
+
+| Debian/Ubuntu  | Fedora / RHEL |
+| ---------------| --------------|
+| apt-get install git intltool libglib2.0-dev libgtk2.0-dev libgtksourceview2.0-dev libpoppler-glib-dev libgtkspell-dev  | dnf install git intltool glib2-devel gtk2-devel gtksourceview2-devel poppler-glib-devel gtkspell-devel |
 
 2) Retrieve Gummi sourcecode
 > git clone https://github.com/alexandervdm/gummi.git
