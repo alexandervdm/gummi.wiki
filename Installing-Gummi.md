@@ -6,21 +6,19 @@ Gummi was packaged for the following platforms:
 
 [[images/distro-ubuntu.png]] **Ubuntu:** [Official repository](https://packages.ubuntu.com/search?keywords=gummi)
 
-[[images/distro-debian.png]] **Debian:** [Official repository](https://packages.qa.debian.org/g/gummi.html)
+[[images/distro-debian.png]] **Debian:** [Official repository](https://tracker.debian.org/pkg/gummi)
 
 [[images/distro-fedora.png]] **Fedora:** [Official repository](https://apps.fedoraproject.org/packages/gummi/overview/)
 
-[[images/distro-opensuse.png]] **OpenSUSE:** [Official repository](http://software.opensuse.org/package/gummi)
+[[images/distro-gentoo.png]] **Gentoo:** [Official repository](https://packages.gentoo.org/package/app-editors/gummi)
 
-[[images/distro-gentoo.png]] **Gentoo:** [Portage entry](https://packages.gentoo.org/package/app-editors/gummi)
+[[images/distro-arch.png]] **Arch:** [Community repository](https://www.archlinux.org/packages/community/x86_64/gummi/)
 
-[[images/distro-arch.png]] **Arch:** [Community repository](https://www.archlinux.org/packages/community/i686/gummi/)
+[[images/distro-slackware.png]] **Slackware:** [SlackBuilds repository](https://slackbuilds.org/repository/14.2/office/gummi/?search=gummi)
 
-![](http://shadowice.org/~flocke/images/linux/distro-exherbo.png) **Exherbo:** [Third party repository (flocke)](https://git.exherbo.org/summer/packages/app-editors/gummi/index.html)
+[[images/distro-source.png]] **OpenBSD** [Ports entry](http://ports.su/editors/gummi)
 
-[[images/distro-slackware.png]] **Slackware:** [SlackBuilds repository](http://slackbuilds.org/repository/14.1/office/gummi/?search=gummi)
-
-[[images/pkgsrc.png]] **Pkgsrc:** [Package entry](http://cdn.netbsd.org/pub/pkgsrc/current/pkgsrc/editors/gummi/README.html)
+[[images/pkgsrc.png]] **NetBSD:** [Pkgsrc entry](http://cdn.netbsd.org/pub/pkgsrc/current/pkgsrc/editors/gummi/README.html)
 
 [[images/ms-windows.png]] **Windows:** [See here](https://github.com/alexandervdm/gummi/wiki/Gummi-for-Windows)
 
