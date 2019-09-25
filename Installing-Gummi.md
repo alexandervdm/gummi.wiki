@@ -18,7 +18,7 @@ Gummi was packaged for the following platforms:
 
 [[images/distro-source.png]] **OpenBSD** [Ports entry](http://ports.su/editors/gummi)
 
-[[images/pkgsrc.png]] **NetBSD:** [Pkgsrc entry](http://cdn.netbsd.org/pub/pkgsrc/current/pkgsrc/editors/gummi/README.html)
+[[images/pkgsrc.png]] **MacOSX / NetBSD:** [Pkgsrc entry](http://cdn.netbsd.org/pub/pkgsrc/current/pkgsrc/editors/gummi/README.html)
 
 [[images/ms-windows.png]] **Windows:** [See here](https://github.com/alexandervdm/gummi/wiki/Gummi-for-Windows)
 
