@@ -41,7 +41,7 @@ On a Debian/Ubuntu system this translates to:
 
 **1. Install Dependencies**
 
-`sudo apt install intltool libglib2.0-dev libgtk-3-dev libgtksourceview-3.0-dev libpoppler-glib-dev libsynctex-dev libgtkspell3-3-0`
+`sudo apt install intltool libglib2.0-dev libgtk-3-dev libgtksourceview-3.0-dev libpoppler-glib-dev libsynctex-dev libgtkspell3-3-dev`
 
 **2. Retrieve Gummi sourcecode**
 
