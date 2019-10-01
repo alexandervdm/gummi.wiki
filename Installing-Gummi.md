@@ -28,33 +28,43 @@ Big thanks to all packagers!
 
 Compiling Gummi is a multi-step process that allows you to run the latest (untested) development code. This procedure is aimed at advanced users and developers. The instructions below are aimed at Ubuntu/Debian environments but should translate to your platform without issues:
 
-1) Install development tools:
+**List of dependencies:**
+* Intltool
+* Glib (>= 2.20)
+* GTK3 (>= 3.20)
+* GTKSourceview (>= 3.4)
+* Gtkspell (>= 3.00)
+* Synctex (>= 1.16)
+* Poppler
 
-| Debian/Ubuntu  | Fedora / RHEL |
-| ---------------| --------------|
-| apt-get install git intltool libglib2.0-dev libgtk2.0-dev libgtksourceview2.0-dev libpoppler-glib-dev libgtkspell-dev  | dnf install git intltool glib2-devel gtk2-devel gtksourceview2-devel poppler-glib-devel gtkspell-devel |
+On a Debian/Ubuntu system this translates to:
 
-2) Retrieve Gummi sourcecode
-> git clone https://github.com/alexandervdm/gummi.git
+**1. Install Dependencies**
 
-3) Configure Gummi build environment
+`sudo apt install intltool libglib2.0-dev libgtk-3-dev libgtksourceview-3.0-dev libpoppler-glib-dev libsynctex-dev libgtkspell3-3-0`
 
-> cd gummi
+**2. Retrieve Gummi sourcecode**
 
-> ./autogen.sh --prefix=/usr
+`git clone https://github.com/alexandervdm/gummi.git`
 
-> ./configure --prefix=/usr
+**3. Configure Gummi build environment**
 
-4) Compile Gummi
+`cd gummi`
 
-> make
+`./autogen.sh --prefix=/usr`
 
-5) Install Gummi
+`./configure --prefix=/usr`
 
-> make install
+**4. Compile Gummi**
 
-Note: I do not recommend installing software outside of your package manager. You can also compile the Gummi sourcecode and use the resulting binary without installing by using the development Makefile. Run the following command to use this alternative procedure:
+`make`
 
-> cd src && make && ./gummi 
+**5. Install Gummi**
+
+`make install`
+
+**Note:** I do not recommend installing software outside of your package manager. You can also compile the Gummi sourcecode and use the resulting binary without installing by using the development Makefile. Run the following command to use this alternative procedure:
+
+`cd src && make && ./gummi`
 
 
