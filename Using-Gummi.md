@@ -14,6 +14,8 @@ As you type latex commands these will be highlighted separate to the rest of you
 
 If you don’t like the default editor colour scheme you can choose alternatives via Edit → Preferences → Font & Colours. For example the Cobalt theme will give you a dark editor background with light writing as opposed to the default.
 
+As of gummi-0.8.0 custom styles will also be available when placed in `~/.config/gummi/styles`
+
 #### Command Completion
 
 To save you time editing common blocks of LaTeX can have shortcut keys or command text assigned to them. Some common examples come pre configured with the program.
