@@ -14,7 +14,7 @@ Gummi was packaged for the following platforms:
 
 [[images/distro-arch.png]] **Arch:** [Community repository](https://www.archlinux.org/packages/community/x86_64/gummi/)
 
-[[images/distro-slackware.png]] **Slackware:** [SlackBuilds repository](https://slackbuilds.org/repository/14.2/office/gummi/?search=gummi)
+[[images/distro-slackware.png]] **Slackware:** [SlackBuilds repository](https://slackbuilds.org/apps/gummi/)
 
 [[images/distro-source.png]] **OpenBSD** [Ports entry](http://ports.su/editors/gummi)
 
