@@ -8,8 +8,6 @@ Gummi was packaged for the following platforms:
 
 [[images/distro-debian.png]] **Debian:** [Official repository](https://tracker.debian.org/pkg/gummi)
 
-[[images/distro-fedora.png]] **Fedora:** [Official repository](https://apps.fedoraproject.org/packages/gummi/overview/)
-
 [[images/distro-gentoo.png]] **Gentoo:** [Official repository](https://packages.gentoo.org/package/app-editors/gummi)
 
 [[images/distro-arch.png]] **Arch:** [Community repository](https://www.archlinux.org/packages/community/x86_64/gummi/)
@@ -21,6 +19,11 @@ Gummi was packaged for the following platforms:
 [[images/pkgsrc.png]] **MacOSX / NetBSD:** [Pkgsrc entry](http://cdn.netbsd.org/pub/pkgsrc/current/pkgsrc/editors/gummi/README.html)
 
 [[images/ms-windows.png]] **Windows:** [See here](https://github.com/alexandervdm/gummi/wiki/Gummi-for-Windows)
+
+An unofficial package for general use on systems that support Flatpak is also available:
+
+[[images/flatpak.png]] **Flatpak:** [Flathub entry](https://flathub.org/nl/apps/app.gummi.gummi)
+
 
 Big thanks to all packagers!
 
@@ -37,7 +40,7 @@ Compiling Gummi is a multi-step process that allows you to run the latest (untes
 * Synctex (>= 1.16)
 * Poppler
 
-On a Debian/Ubuntu system this translates to:
+On a Debian based system this translates to:
 
 **1. Install Dependencies**
 
